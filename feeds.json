@@ -1,0 +1,15 @@
+{
+  "_comment": "Public live audio feeds for EZ-Scanner. kind: 'stream' = direct audio URL playable in-app; 'web' = a website opened in your browser; 'rf' = browser-based software-defined radio. Edit freely; the app reloads this. Listening to public, unencrypted feeds is legal in most places — see README.",
+  "feeds": [
+    {"name": "Broadcastify — live Police / Fire / EMS feeds", "category": "Find a local feed", "kind": "web", "url": "https://www.broadcastify.com/listen/", "note": "The biggest directory of live public-safety scanner feeds. Pick your area."},
+    {"name": "OpenMHz — free public trunked scanner", "category": "Find a local feed", "kind": "web", "url": "https://openmhz.com/", "note": "Free, open scanner-call archive and live systems by area."},
+    {"name": "RadioReference — frequency & agency database", "category": "Find a local feed", "kind": "web", "url": "https://www.radioreference.com/db/", "note": "Look up who uses what frequency in your county."},
+    {"name": "LiveATC — live air-traffic control", "category": "Find a local feed", "kind": "web", "url": "https://www.liveatc.net/", "note": "Airport tower/approach audio worldwide."},
+
+    {"name": "WebSDR — worldwide public radios (listen in browser)", "category": "Listen to real radio (no hardware)", "kind": "rf", "url": "http://websdr.org/", "note": "Tune real shortwave/ham radio through receivers shared online."},
+    {"name": "KiwiSDR — public receiver map (listen in browser)", "category": "Listen to real radio (no hardware)", "kind": "rf", "url": "http://kiwisdr.com/public/", "note": "Hundreds of public software radios you can tune from the browser."},
+
+    {"name": "SomaFM — Groove Salad (audio test)", "category": "Test streams (music)", "kind": "stream", "url": "http://ice1.somafm.com/groovesalad-128-mp3", "note": "Use this to confirm in-app audio works."},
+    {"name": "SomaFM — DEF CON Radio (audio test)", "category": "Test streams (music)", "kind": "stream", "url": "http://ice1.somafm.com/defcon-128-mp3", "note": "Another public stream to test playback."}
+  ]
+}
